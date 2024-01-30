@@ -64,7 +64,7 @@ Here's an example demonstrating the usage of `oyzem` to memoize a simple additio
 .. code-block:: go
 
     // Import the oyzem library
-    import "github.com/your-username/oyzem"
+    import "github.com/simplyYan/oyzem"
 
     // Create a new Memoizer instance
     memoizer := oyzem.New()
